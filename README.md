@@ -1,16 +1,16 @@
-# info_page
+# Flutter Simple Info Page
 
-A new Flutter project.
+My first project using Flutter. This app displays a simple personal info page with a name, profession, description, and workplace.
 
-## Getting Started
+## 🖼️ Screenshots
 
-This project is a starting point for a Flutter application.
+### Info Page
+![Home Page](screenshots/UI_Screenshot.png)
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🧰 Built With
+- Flutter
+- Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📄 License
+This project is licensed under the MIT License.
