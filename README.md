@@ -13,4 +13,4 @@ My first project using Flutter. This app displays a simple personal info page wi
 - Dart
 
 ## 📄 License
-This project is licensed under the MIT License.
+This project has no license and is free to use by everyone.
